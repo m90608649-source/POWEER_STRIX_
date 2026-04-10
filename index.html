@@ -1,0 +1,216 @@
+<!-- FILE 1: index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>POWER STRIX | Neon Gaming Arena</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NEON BACKGROUND -->
+    <div class="neon-bg"></div>
+    <div class="custom-bg" id="customBg"></div>
+    <div class="neon-grid"></div>
+    <div class="smoke-effect"></div>
+    <div class="laser-show"></div>
+
+    <!-- LOADING SCREEN WITH LOGO -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-logo-container">
+            <div class="loading-logo" id="loadingLogo">
+                <img src="images/logo.png" alt="POWER STRIX" id="logoImage" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                <div class="logo-text-fallback" style="display: none;">
+                    <i class="fas fa-bolt"></i>
+                    <span>POWER STRIX</span>
+                    <i class="fas fa-gamepad"></i>
+                </div>
+            </div>
+            <div class="loading-tagline">ULTIMATE GAMING HUB</div>
+        </div>
+        <div class="loading-spinner"></div>
+        <div class="loading-progress">
+            <div class="progress-fill"></div>
+        </div>
+        <p class="loading-text">LOADING NEON ARENA... <span id="loadingPercent">0</span>%</p>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div id="mainContent" class="main-content">
+        
+        <!-- SOUND VISUALIZER -->
+        <div class="sound-visualizer">
+            <div class="v-bar"></div><div class="v-bar"></div><div class="v-bar"></div>
+            <div class="v-bar"></div><div class="v-bar"></div><div class="v-bar"></div>
+            <div class="v-bar"></div><div class="v-bar"></div>
+        </div>
+
+        <!-- NAVIGATION BAR -->
+        <nav class="navbar glass" data-aos="fade-down">
+            <div class="logo">
+                <img src="images/logo-small.png" alt="Logo" id="smallLogo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" style="height: 45px;">
+                <div class="logo-fallback" style="display: none;">
+                    <i class="fas fa-bolt"></i>
+                    <span>POWER<span class="neon">STRIX</span></span>
+                </div>
+            </div>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="gameSearch" placeholder="Search games...">
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">HOME</a>
+                <a href="#ps5" class="nav-link">PS5</a>
+                <a href="#ps4" class="nav-link">PS4</a>
+                <a href="#rates" class="nav-link">RATES</a>
+                <a href="#offers" class="nav-link">OFFERS</a>
+                <a href="#contact" class="nav-link">CONTACT</a>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn-book" id="bookNavBtn"><i class="fas fa-ticket-alt"></i> BOOK NOW</button>
+            </div>
+        </nav>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="hero-content" data-aos="zoom-in">
+                <div class="hero-badge">
+                    <span class="badge neon-border"><i class="fas fa-gamepad"></i> ULTIMATE GAMING ARENA <i class="fas fa-headphones"></i></span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="neon-text">POWER STRIX</span>
+                    <span class="white-text">GAMING HUB</span>
+                </h1>
+                <p class="hero-desc">Experience the next level of gaming with PS5, PS4, RGB arena, and premium gaming setups.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" id="startPlayingBtn"><i class="fas fa-play"></i> START GAMING</button>
+                    <button class="btn-secondary" id="watchTrailerBtn"><i class="fas fa-video"></i> WATCH TOUR</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-number" data-target="25">0</span><span class="stat-label">GAMES</span></div>
+                    <div class="stat"><span class="stat-number" data-target="12">0</span><span class="stat-label">RIGS</span></div>
+                    <div class="stat"><span class="stat-number" data-target="500">0</span><span class="stat-label">GAMERS</span></div>
+                    <div class="stat"><span class="stat-number" data-target="24">0</span><span class="stat-label">HOURS</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section class="features-section">
+            <div class="section-header" data-aos="fade-up"><h2 class="section-title">PREMIUM <span class="neon-text">FEATURES</span></h2><div class="section-line"></div></div>
+            <div class="features-grid">
+                <div class="feature-card glass" data-aos="flip-left"><i class="fas fa-tachometer-alt"></i><h3>ULTRA LOW LATENCY</h3><p>1ms response time</p></div>
+                <div class="feature-card glass" data-aos="flip-left" data-aos-delay="100"><i class="fas fa-headphones"></i><h3>7.1 SURROUND SOUND</h3><p>Premium audio</p></div>
+                <div class="feature-card glass" data-aos="flip-left" data-aos-delay="200"><i class="fas fa-lightbulb"></i><h3>RGB LIGHTING</h3><p>256 color zones</p></div>
+                <div class="feature-card glass" data-aos="flip-left" data-aos-delay="300"><i class="fas fa-couch"></i><h3>PREMIUM SEATING</h3><p>Gaming chairs</p></div>
+            </div>
+        </section>
+
+        <!-- PS5 GAMES SECTION -->
+        <section id="ps5" class="games-section">
+            <div class="section-header" data-aos="fade-right"><h2 class="section-title"><i class="fab fa-playstation"></i> PS5 <span class="neon-text">GAMES</span></h2><div class="section-line"></div></div>
+            <div class="games-grid" id="ps5Grid"></div>
+        </section>
+
+        <!-- PS4 GAMES SECTION -->
+        <section id="ps4" class="games-section">
+            <div class="section-header" data-aos="fade-right"><h2 class="section-title"><i class="fab fa-playstation"></i> PS4 <span class="neon-text">GAMES</span></h2><div class="section-line"></div></div>
+            <div class="games-grid" id="ps4Grid"></div>
+        </section>
+
+        <!-- RATES SECTION -->
+        <section id="rates" class="rates-section">
+            <div class="section-header" data-aos="fade-up"><h2 class="section-title"><i class="fas fa-tags"></i> OUR <span class="neon-text">RATES</span></h2><div class="section-line"></div></div>
+            <div class="rates-container">
+                <div class="rate-card glass" data-aos="flip-up"><h3><i class="fab fa-playstation"></i> PS5 RATES</h3>
+                    <ul><li><span><i class="fas fa-clock"></i> 1 Hour</span><span class="price">₹149</span></li><li><span><i class="fas fa-clock"></i> 2 Hours</span><span class="price">₹250</span></li><li><span><i class="fas fa-clock"></i> 3 Hours</span><span class="price">₹360</span></li><li><span><i class="fas fa-gamepad"></i> Extra Controller</span><span class="price">+₹50</span></li></ul>
+                    <button class="btn-book-now" data-console="PS5">🎮 BOOK PS5</button>
+                </div>
+                <div class="rate-card glass" data-aos="flip-up" data-aos-delay="100"><h3><i class="fab fa-playstation"></i> PS4 RATES</h3>
+                    <ul><li><span><i class="fas fa-clock"></i> 1 Hour</span><span class="price">₹99</span></li><li><span><i class="fas fa-clock"></i> 2 Hours</span><span class="price">₹160</span></li><li><span><i class="fas fa-clock"></i> 3 Hours</span><span class="price">₹360</span></li><li><span><i class="fas fa-gamepad"></i> Extra Controller</span><span class="price">+₹50</span></li></ul>
+                    <button class="btn-book-now" data-console="PS4">🎮 BOOK PS4</button>
+                </div>
+                <div class="rate-card glass" data-aos="flip-up" data-aos-delay="200"><h3><i class="fas fa-crown"></i> PRO GEAR</h3>
+                    <ul><li><span><i class="fas fa-car"></i> Steering Wheel</span><span class="price">₹199/hr</span></li><li><span><i class="fas fa-vr-cardboard"></i> VR Headset</span><span class="price">₹299/hr</span></li><li><span><i class="fas fa-tachometer-alt"></i> Racing Sim</span><span class="price">₹399/hr</span></li><li><span><i class="fas fa-headphones"></i> DJ Headset</span><span class="price">+₹30</span></li></ul>
+                    <button class="btn-book-now" data-console="PRO">🎮 BOOK PRO</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPECIAL OFFERS SECTION -->
+        <section id="offers" class="offers-section">
+            <div class="section-header" data-aos="fade-up"><h2 class="section-title"><i class="fas fa-gift"></i> SPECIAL <span class="neon-text">OFFERS</span></h2><div class="section-line"></div></div>
+            <div class="offers-container">
+                <div class="offer-card glass" data-aos="fade-right"><i class="fas fa-calendar-week"></i><h3>WEEKEND PASS</h3><p class="offer-price">₹999</p><p>5 Hours Gaming + Free Snacks</p><span class="offer-badge">HOT</span></div>
+                <div class="offer-card glass" data-aos="fade-up"><i class="fas fa-users"></i><h3>GROUP BOOKING</h3><p class="offer-price">20% OFF</p><p>For 4+ Players</p><span class="offer-badge">POPULAR</span></div>
+                <div class="offer-card glass" data-aos="fade-left"><i class="fas fa-birthday-cake"></i><h3>BIRTHDAY SPECIAL</h3><p class="offer-price">FREE 1 HOUR</p><p>On Birthday Week</p><span class="offer-badge">NEW</span></div>
+                <div class="offer-card glass" data-aos="fade-right" data-aos-delay="100"><i class="fas fa-graduation-cap"></i><h3>STUDENT DISCOUNT</h3><p class="offer-price">15% OFF</p><p>Valid ID Required</p><span class="offer-badge">OFFER</span></div>
+                <div class="offer-card glass" data-aos="fade-up" data-aos-delay="100"><i class="fas fa-user-friends"></i><h3>REFER A FRIEND</h3><p class="offer-price">₹100 OFF</p><p>For Both</p><span class="offer-badge">BEST</span></div>
+                <div class="offer-card glass" data-aos="fade-left" data-aos-delay="100"><i class="fas fa-moon"></i><h3>NIGHT PACK</h3><p class="offer-price">₹799</p><p>9 PM - 12 AM (3hrs)</p><span class="offer-badge">LIMITED</span></div>
+            </div>
+        </section>
+
+        <!-- TIME SLOTS -->
+        <section class="timeslot-section">
+            <div class="timeslot-card glass" data-aos="fade-up"><i class="fas fa-clock"></i><h3>TIME SLOTS</h3>
+                <div class="slots"><span>10:00 AM - 11:00 AM</span><span>11:00 AM - 12:00 PM</span><span>12:00 PM - 1:00 PM</span><span>1:00 PM - 2:00 PM</span><span>2:00 PM - 3:00 PM</span><span>3:00 PM - 4:00 PM</span><span>4:00 PM - 5:00 PM</span><span>5:00 PM - 6:00 PM</span><span>6:00 PM - 7:00 PM</span><span>7:00 PM - 8:00 PM</span><span>8:00 PM - 9:00 PM</span><span>9:00 PM - 10:00 PM</span></div>
+                <p class="note">*Advance booking recommended | 24/7 Available</p>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section">
+            <div class="section-header" data-aos="fade-up"><h2 class="section-title"><i class="fas fa-address-card"></i> CONTACT <span class="neon-text">US</span></h2><div class="section-line"></div></div>
+            <div class="contact-container">
+                <div class="contact-info glass" data-aos="fade-right">
+                    <h3><i class="fas fa-store"></i> OUR LOCATION</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Puthanpalam, Nedumangad, Kerala 695541</p>
+                    <p><i class="fas fa-phone"></i> +91 9207407046</p>
+                    <p><i class="fas fa-envelope"></i> khanalameen36@gmail.com</p>
+                    <p><i class="fas fa-clock"></i> Open 24/7 | All Days</p>
+                </div>
+                <div class="contact-map glass" data-aos="fade-left">
+                    <h3><i class="fas fa-map"></i> FIND US</h3>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3946.847912345678!2d77.0025719!3d8.6288512!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05c762b01462e5%3A0xb70e27a63c38f469!2sPOWER%20STRIX%20GAMING%20HUB!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="200" style="border:0; border-radius:15px;" allowfullscreen="" loading="lazy"></iframe>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/power_strix" target="_blank" class="social-link"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                        <a href="#" class="social-link"><i class="fab fa-discord"></i> Discord</a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i> Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="emergency-contact glass" data-aos="fade-up">
+                <i class="fas fa-phone-alt"></i>
+                <span>24/7 SUPPORT: <strong>9207407046</strong></span>
+                <i class="fas fa-headset"></i>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2024 POWER STRIX GAMING HUB — Neon Gaming Arena | Play.Win.Dominate</p>
+        </footer>
+    </div>
+
+    <!-- AUDIO CONTROL -->
+    <div class="audio-control glass" id="audioToggle">
+        <div class="eq-bars"><span></span><span></span><span></span><span></span></div>
+        <i id="audioIcon" class="fas fa-volume-up"></i>
+        <span>BGM</span>
+    </div>
+    
+    <!-- YOUR BACKGROUND MUSIC - REPLACE WITH YOUR MP3 -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="music/bgm.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- BACK TO TOP -->
+    <button id="backToTop" class="back-to-top glass"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
